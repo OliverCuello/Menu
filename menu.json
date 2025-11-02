@@ -1,0 +1,53 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "nombre": "Inicio",
+      "enlace": "/inicio"
+    },
+    {
+      "id": 2,
+      "nombre": "Servicios",
+      "enlace": "/servicios",
+      "subitems": [
+        {
+          "id": 21,
+          "nombre": "Consultoría",
+          "enlace": "/servicios/consultoria"
+        },
+        {
+          "id": 22,
+          "nombre": "Implementación",
+          "enlace": "/servicios/implementacion"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Productos",
+      "enlace": "/productos",
+      "subitems": [
+        {
+          "id": 31,
+          "nombre": "Cuentas",
+          "enlace": "/productos/cuentas"
+        },
+        {
+          "id": 32,
+          "nombre": "Tarjetas",
+          "enlace": "/productos/tarjetas"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Préstamos",
+      "enlace": "/prestamos"
+    },
+    {
+      "id": 5,
+      "nombre": "Contacto",
+      "enlace": "/contacto"
+    }
+  ]
+}

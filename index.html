@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Corporate Menu - Demo (Green & Gray)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <div class="logo">CB</div>
+      <div>
+        <h1>CorporateBank</h1>
+        <small>Soluciones financieras</small>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="btn-open-form" class="btn outline">Agregar opción</button>
+      <button id="btn-download" class="btn">Descargar menu.json</button>
+      <button id="btn-reset" class="btn ghost">Reset</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <aside class="sidebar" id="menu" aria-label="Main menu"></aside>
+
+    <section class="content" id="content">
+      <h2>Bienvenido</h2>
+      <p>Seleccione una opción del menú para ver la sección correspondiente.</p>
+    </section>
+  </main>
+
+  <!-- Modal form -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" aria-label="Close">✖</button>
+      <h3 id="modal-title">Agregar opción</h3>
+      <form id="item-form">
+        <label>Id (número)
+          <input type="number" id="field-id" required />
+        </label>
+        <label>Parent Id (vacío = menú principal)
+          <input type="number" id="field-parent" placeholder="p.ej. 2 para subítem" />
+        </label>
+        <label>Nombre
+          <input type="text" id="field-nombre" required maxlength="80" />
+        </label>
+        <label>Enlace / slug (se mostrará como id de sección)
+          <input type="text" id="field-enlace" required placeholder="p.ej. /servicios" />
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn">Guardar</button>
+          <button type="button" id="btn-delete" class="btn danger">Eliminar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
